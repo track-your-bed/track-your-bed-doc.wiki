@@ -5,7 +5,7 @@ count has exactly one bed type related, but one bed type can be related to multi
 each of the aforementioned data types in detail. Each data type entity is identified by a randomly generated type 4 
 UUID, which is also the primary key in the corresponding table.
 
-![datamodel](https://imgur.com/a/VfxqGXr)
+![datamodel](https://github.com/turing85/bettenkapazitaet-doc/blob/master/datamodel/simple/datamodel.png)
 
 # Hospital data type
 table name: `hospital`
