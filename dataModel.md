@@ -8,7 +8,7 @@ The ERDs are written in [plainuml][plainuml]. If you are using [IntelliJ][intell
 
 ## [Simple model][simpleModel]
 
-## [bed-identity model][bedidentitymodel]
+## [Bed identity model][bedidentitymodel]
 
 [postgreSQL]: https://www.postgresql.org/
 [plainuml]: https://plantuml.com/
